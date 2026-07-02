@@ -1,0 +1,6 @@
+{
+  "name": "GoBitez",
+  "description": "A premium full-stack food commerce platform. Features include scheduled pickups, active tracking, shop dashboards, admin feature flags, and Gemini AI recommended pairings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
